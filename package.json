@@ -1,0 +1,48 @@
+{
+  "name": "memories-instagram-app",
+  "version": "1.0.0",
+  "description": "An Instagram-style memory sharing application with modern UI and responsive design",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "live-server . --port=3000 --open=/",
+    "build": "echo 'Static site - no build needed'",
+    "deploy": "vercel --prod",
+    "preview": "npx serve ."
+  },
+  "keywords": [
+    "memories",
+    "instagram",
+    "social-media",
+    "photos",
+    "responsive",
+    "modern-ui",
+    "static-site",
+    "pwa-ready"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/memories-instagram-app.git"
+  },
+  "homepage": "https://your-memories-app.vercel.app",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "browserslist": [
+    "defaults",
+    "not ie 11",
+    "not op_mini all",
+    "last 2 versions"
+  ],
+  "vercel": {
+    "public": true,
+    "github": {
+      "silent": true
+    }
+  }
+}
